@@ -1,0 +1,64 @@
+# 构建输出
+/build/
+/build32/
+/build64/
+/build-release/
+/build-dbg/
+/*/x64/
+/*/x86/
+bin/
+obj/
+
+# 安装/打包产物
+*.zip
+*.7z
+*.log
+
+# CMake 中间文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+*.ninja
+*.ninja_deps
+
+# Visual Studio
+.vs/
+*.slnx
+*.user
+*.vcxproj.user
+*.suo
+*.sdf
+*.opendb
+*.VC.db
+
+# Qt 生成文件
+*_autogen/
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+
+# 本地运行日志
+智朵软联打印客户端/
+
+# 系统临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 本地构建/编译检查目录
+/build-check/
+
+# 本地运行配置：只提交 config.example.env
+/config.env
+/config.local.env
+*.local.env
+
+# 本地证书目录（只允许运行时缓存到用户目录，不入库）
+/certs/
+
+# 安装包构建目录
+/dist/

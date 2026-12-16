@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>print.js</file>
+        <file>logo-108.png</file>
+    </qresource>
+</RCC>
